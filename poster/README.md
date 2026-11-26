@@ -1,8 +1,11 @@
-# Pôster Científico
+# 🖼️ Pôster Científico
 
-Esta pasta é destinada a armazenar todos os materiais relacionados ao pôster da pesquisa.
+Este diretório reúne a estrutura textual e o roteiro visual para a montagem do banner/pôster acadêmico de apresentação dos resultados do estudo.
 
-**O que colocar aqui:**
-- Rascunhos de texto para o pôster.
-- Arquivos de design ou links (se estiverem usando Canva, por exemplo, podem criar um arquivo de texto com o link).
-- A versão final exportada do pôster (ex: `poster_final.pdf` ou `poster_final.png`).
+---
+
+## 📂 Arquivos
+
+| Arquivo | Descrição |
+| :--- | :--- |
+| [`poster_content.md`](./poster_content.md) | Conteúdo completo revisado (Introdução, Fonte de Dados, Metodologia, Resultados Principais com indicação dos gráficos de `../graphs/`, Conclusão e Referências). |
